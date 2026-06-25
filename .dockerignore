@@ -1,0 +1,21 @@
+# Exclude local build artifacts (generated inside the container)
+target/
+
+# Exclude IDE files
+.idea/
+*.iws
+*.iml
+*.ipr
+.vscode/
+
+# Exclude Git files
+.git/
+.gitignore
+
+# Exclude .env (must not be sent to the build context)
+.env
+
+# Exclude documentation and optional scripts
+HELP.md
+README.md
+

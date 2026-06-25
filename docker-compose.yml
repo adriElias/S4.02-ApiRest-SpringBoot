@@ -1,0 +1,11 @@
+services:
+  fruit-api-h2:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    ports:
+      - "${SERVER_PORT:-8080}:${SERVER_PORT:-8080}"
+    env_file:
+      - .env
+    restart: always
+
